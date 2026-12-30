@@ -1,30 +1,30 @@
 {
   "source": "pykrx KRX OHLCV",
-  "updatedAt": "2026-12-30T06:50:23+09:00",
-  "updatedLabel": "2026.12.30 06:50",
+  "updatedAt": "2026-12-31T08:46:47+09:00",
+  "updatedLabel": "2026.12.31 08:46",
   "stocks": {
     "102110": {
       "name": "TIGER 200",
-      "date": "2026-12-29",
-      "close": 81910,
-      "changeRate": 3.02,
-      "volume": 4969533,
+      "date": "2026-12-30",
+      "close": 80460,
+      "changeRate": -1.77,
+      "volume": 3973312,
       "note": "커뮤니티 감정: 긍정 44%"
     },
     "005930": {
       "name": "삼성전자",
-      "date": "2026-12-29",
-      "close": 180400,
-      "changeRate": 0.73,
-      "volume": 14275270,
+      "date": "2026-12-30",
+      "close": 176500,
+      "changeRate": -2.16,
+      "volume": 10969439,
       "note": "감정: 긍정 62%"
     },
     "000660": {
       "name": "SK하이닉스",
-      "date": "2026-12-29",
-      "close": 1156000,
-      "changeRate": 3.31,
-      "volume": 2160788,
+      "date": "2026-12-30",
+      "close": 1129000,
+      "changeRate": -2.34,
+      "volume": 1543521,
       "note": "감정: 긍정 68%"
     }
   }
